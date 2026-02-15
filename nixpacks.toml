@@ -1,0 +1,5 @@
+[phases.setup]
+nixPkgs = ["python312"]
+
+[start]
+cmd = "./run_loop.sh"
